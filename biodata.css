@@ -1,0 +1,512 @@
+/* Main section heading */
+#biodata h2 {
+    font-family: 'Trebuchet MS';
+    color: #fff2b2;
+    font-size: 42px;
+    line-height: 1.1;
+    margin: 0 0 12px 0;
+}
+
+/* Top profile card */
+.biodata-header-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #f7f4e4;
+    color: #3a2c57;
+    border: 1.5px solid #523f77;
+    border-radius: 14px;
+    padding: 20px 22px;
+    box-shadow: 0 4px 0 #523f77;
+    margin-bottom: 16px;
+}
+
+.biodata-top-photo {
+    flex-shrink: 0;
+}
+
+.biodata-photo {
+    width: 124px;
+    height: 124px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 2px solid #523f77;
+    display: block;
+}
+
+/* Name inside the profile card */
+.biodata-intro-text h3 {
+    color: #523f77;
+    font-family: 'Trebuchet MS';
+    font-size: 22px;
+    line-height: 1.25;
+    margin: 0 0 8px 0;
+}
+
+.biodata-intro-text p {
+    font-family: 'Trebuchet MS';
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #4a3b69;
+    margin: 0 0 10px 0;
+}
+
+.quick-vibe-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.vibe-pill {
+    font-family: 'Trebuchet MS';
+    font-size: 12px;
+    font-weight: bold;
+    background-color: #fff8d6;
+    color: #523f77;
+    border: 1px solid #523f77;
+    border-radius: 8px;
+    padding: 4px 10px;
+}
+
+/* Quick summary strip */
+.highlights-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.highlight-stat {
+    background-color: #f7f4e4;
+    color: #3a2c57;
+    border: 1.5px solid #523f77;
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: 0 3px 0 #523f77;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.stat-num {
+    font-family: 'Trebuchet MS';
+    font-size: 18px;
+    font-weight: bold;
+    color: #523f77;
+}
+
+.stat-label {
+    font-family: 'Trebuchet MS';
+    font-size: 12px;
+    font-weight: 600;
+    color: #4a3b69;
+}
+
+/* Shared card container for each section */
+.biodata-block {
+    background-color: #f7f4e4;
+    color: #3a2c57;
+    border: 1.5px solid #523f77;
+    border-radius: 14px;
+    padding: 20px 22px;
+    box-shadow: 0 4px 0 #523f77;
+    margin-bottom: 18px;
+}
+
+.block-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+    border-bottom: 1px dashed #523f77;
+}
+
+.biodata-block h3 {
+    font-family: 'Trebuchet MS';
+    font-size: 18px;
+    color: #523f77;
+    margin: 0;
+}
+
+.biodata-subdesc {
+    font-family: 'Trebuchet MS';
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #4a3b69;
+    margin: 0 0 12px 0;
+}
+
+/* Personal info grid */
+.biodata-info-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.biodata-mini-box {
+    background-color: #fff8d6;
+    border: 1.5px solid #523f77;
+    border-radius: 10px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.biodata-label {
+    font-family: 'Trebuchet MS';
+    font-size: 12px;
+    font-weight: bold;
+    color: #695591;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.biodata-value {
+    font-family: 'Trebuchet MS';
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #3a2c57;
+    overflow-wrap: anywhere;
+}
+
+/* Skills cards and tag buttons */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.skill-card {
+    background-color: #fff8d6;
+    border: 1.5px solid #523f77;
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: 0 3px 0 #523f77;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.card-index {
+    font-family: 'Trebuchet MS';
+    font-size: 12px;
+    font-weight: bold;
+    background-color: #fff2b2;
+    color: #523f77;
+    border: 1px solid #523f77;
+    border-radius: 6px;
+    padding: 2px 8px;
+    align-self: flex-start;
+}
+
+.skill-card h4 {
+    font-family: 'Trebuchet MS';
+    font-size: 15px;
+    color: #523f77;
+    margin: 0;
+}
+
+.skill-card p {
+    font-family: 'Trebuchet MS';
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: #4a3b69;
+    margin: 0;
+}
+
+.skill-tags {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-top: auto;
+    padding-top: 4px;
+}
+
+.skill-chip {
+    cursor: pointer;
+    font-family: 'Trebuchet MS';
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 999px;
+    border: 1px solid #523f77;
+    background-color: #f7f4e4;
+    color: #523f77;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skill-chip:hover {
+    background-color: #fff2b2;
+}
+
+.skill-chip.active-chip {
+    background-color: #fff2b2;
+    box-shadow: 0 2px 0 #523f77;
+}
+
+.skill-chip:focus-visible {
+    outline: 2px solid #523f77;
+    outline-offset: 2px;
+}
+
+.skill-spotlight-box {
+    font-family: 'Trebuchet MS';
+    background-color: #fff8d6;
+    border: 1.5px solid #523f77;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #3a2c57;
+    overflow-wrap: anywhere;
+}
+
+/* Interest buttons and collapsible detail boxes */
+.interest-note {
+    font-family: 'Trebuchet MS';
+    font-size: 12.5px;
+    color: #4a3b69;
+    margin: 0 0 10px 0;
+}
+
+.interest-list {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.interest-tag {
+    cursor: pointer;
+    font-family: 'Trebuchet MS';
+    font-size: 12.5px;
+    font-weight: bold;
+    padding: 7px 13px;
+    border-radius: 10px;
+    border: 1.5px solid #523f77;
+    background-color: #fff8d6;
+    color: #523f77;
+    box-shadow: 0 3px 0 #523f77;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.interest-tag:hover {
+    background-color: #fff2b2;
+    transform: translateY(-1px);
+}
+
+.interest-tag.active-tag {
+    background-color: #fff2b2;
+    transform: none;
+}
+
+.interest-tag:focus-visible {
+    outline: 2px solid #523f77;
+    outline-offset: 2px;
+}
+
+.interest-detail {
+    display: none;
+    position: relative;
+    font-family: 'Trebuchet MS';
+    background-color: #fff8d6;
+    color: #3a2c57;
+    border: 1.5px solid #523f77;
+    border-radius: 12px;
+    padding: 14px 38px 14px 16px;
+    box-shadow: 0 3px 0 #523f77;
+    margin-bottom: 10px;
+}
+
+.interest-detail.show {
+    display: block;
+}
+
+.interest-detail-inner {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.interest-img {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1.5px solid #523f77;
+    flex-shrink: 0;
+}
+
+.interest-detail ul {
+    margin: 6px 0 0 18px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.close-detail-btn {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    cursor: pointer;
+    font-family: 'Trebuchet MS';
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    border: 1px solid #523f77;
+    background-color: #f7f4e4;
+    color: #523f77;
+    font-weight: bold;
+    line-height: 1;
+    transition: background-color 0.2s ease;
+}
+
+.close-detail-btn:hover {
+    background-color: #fff2b2;
+}
+
+.close-detail-btn:focus-visible {
+    outline: 2px solid #523f77;
+    outline-offset: 2px;
+}
+
+/* Spotify layout buttons and track cards */
+.spotify-toolbar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.spotify-mode-btn,
+.spotify-tab-btn {
+    cursor: pointer;
+    font-family: 'Trebuchet MS';
+    font-size: 12px;
+    font-weight: bold;
+    padding: 7px 13px;
+    border-radius: 8px;
+    border: 1.5px solid #523f77;
+    background-color: #fff8d6;
+    color: #523f77;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.spotify-mode-btn:hover,
+.spotify-tab-btn:hover {
+    background-color: #f7f4e4;
+}
+
+.spotify-mode-btn.active-mode,
+.spotify-tab-btn.active-tab {
+    background-color: #fff2b2;
+    box-shadow: 0 2px 0 #523f77;
+}
+
+.spotify-mode-btn:focus-visible,
+.spotify-tab-btn:focus-visible {
+    outline: 2px solid #523f77;
+    outline-offset: 2px;
+}
+
+.spotify-tab-row {
+    display: none;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+.spotify-tab-row.show-tabs {
+    display: flex;
+}
+
+.spotify-embed-wrap {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.spotify-embed-wrap.spotlight-mode {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.spotify-card {
+    background-color: #fff8d6;
+    border: 1.5px solid #523f77;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 3px 0 #523f77;
+}
+
+.spotify-card.hidden-track {
+    display: none;
+}
+
+.track-badge {
+    display: inline-block;
+    font-family: 'Trebuchet MS';
+    font-size: 12px;
+    font-weight: bold;
+    background-color: #fff2b2;
+    color: #523f77;
+    border: 1px solid #523f77;
+    border-radius: 6px;
+    padding: 2px 8px;
+    margin-bottom: 8px;
+}
+
+.spotify-card iframe {
+    border-radius: 10px;
+    display: block;
+    border: none;
+}
+
+/* Responsive adjustments for smaller viewports */
+@media (max-width: 900px) {
+    .highlights-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 720px) {
+    #biodata h2 {
+        font-size: 32px;
+    }
+
+    .biodata-header-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .quick-vibe-row {
+        justify-content: center;
+    }
+
+    .biodata-info-list,
+    .spotify-embed-wrap {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .highlights-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .biodata-block,
+    .biodata-header-card {
+        padding: 16px;
+    }
+
+    .interest-detail-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

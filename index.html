@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Nurul Husna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top announcement marquee -->
+    <marquee class="top-marquee" behavior="scroll" direction="left">
+        ✮⋆˙ WELCOME TO HUSNAAWIE'S PAGE ! ˙⋆✮
+    </marquee>
+
+    <div class="page-wrapper">
+        <!-- Left navigation sidebar -->
+        <nav class="left-sidebar" aria-label="Main navigation">
+            <div class="sidebar-brand">
+                <div class="sidebar-brand-name">NURUL HUSNA</div>
+                <div class="sidebar-brand-sub">PERSONAL PORTFOLIO</div>
+            </div>
+
+            <!-- Live date and time widget -->
+            <div class="sidebar-datetime" id="live-clock" aria-live="polite">
+                <div class="clock-top-row">
+                    <span class="clock-pill">LIVE</span>
+                    <span class="clock-date">Loading...</span>
+                </div>
+                <div class="clock-time">00:00:00 AM</div>
+            </div>
+
+            <a href="index.html" class="nav-link active">HOME</a>
+            <a href="biodata.html" class="nav-link">BIODATA</a>
+            <a href="education.html" class="nav-link">EDUCATION</a>
+            <a href="experience.html" class="nav-link">EXPERIENCE</a>
+            <a href="family.html" class="nav-link">FAMILY</a>
+            <a href="gallery.html" class="nav-link">GALLERY</a>
+            <a href="contact.html" class="nav-link">CONTACT</a>
+
+            <!-- Font size controls placed below CONTACT without a box -->
+            <div class="sidebar-text-size" aria-label="Font size controls">
+                <span class="dock-label">Text Size</span>
+                <div class="dock-buttons">
+                    <button type="button" class="font-btn" onclick="changeFontSize(-1)" title="Decrease text size">A-</button>
+                    <button type="button" class="font-btn" onclick="resetFontSize()" title="Reset text size">A</button>
+                    <button type="button" class="font-btn" onclick="changeFontSize(1)" title="Increase text size">A+</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main content area -->
+        <main class="content-area">
+            <!-- Hero introduction card -->
+            <section class="hero-box reveal">
+                <div class="hero-left">
+                    <h1 class="big-hi">Hi, <span>my name is Husna</span></h1>
+                    <p class="hero-desc">
+                        Sharing my academic journey, hands-on registration internship, family moments, and the everyday things I love.
+                    </p>
+                </div>
+
+                <div class="hero-right">
+                    <div class="photo-frame">
+                        <img src="home1.jpg" alt="Nurul Husna portrait">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quote and program highlight strip -->
+            <section class="story-banner reveal">
+                <p>
+                    &ldquo;Every record tells a story, and every chapter shapes who I become.&rdquo;
+                </p>
+                <span class="story-badge">SI110 • UITM SEGAMAT</span>
+            </section>
+
+            <!-- Portfolio preview grid -->
+            <section class="preview-section reveal" id="portfolio-preview">
+                <div class="preview-top">
+                    <div class="section-header">
+                        <span class="section-eyebrow">EXPLORE SECTIONS</span>
+                        <h3 class="section-heading">Discover More About Me</h3>
+                        <p class="section-subtext">Pick a card below to browse my background, milestones, memories, and contact details.</p>
+                    </div>
+
+                    <div class="filter-pills" role="tablist" aria-label="Filter preview cards">
+                        <button type="button" class="filter-btn active" data-filter="all">All</button>
+                        <button type="button" class="filter-btn" data-filter="journey">Journey</button>
+                        <button type="button" class="filter-btn" data-filter="life">Life &amp; Snapshots</button>
+                    </div>
+                </div>
+
+                <div class="preview-grid">
+                    <a href="biodata.html" class="preview-card reveal" data-category="life">
+                        <div class="card-media">
+                            <img src="home3.jpg" alt="Biodata preview">
+                            <span class="card-tag">01</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-pill-label">Personal</span>
+                            <div class="card-title-row">
+                                <h4>Biodata</h4>
+                                <span class="card-arrow">&rarr;</span>
+                            </div>
+                            <p>A quick look into who I am, my personality, and what I enjoy doing off-screen.</p>
+                            <span class="card-link">Open Biodata</span>
+                        </div>
+                    </a>
+
+                    <a href="education.html" class="preview-card reveal" data-category="journey">
+                        <div class="card-media">
+                            <img src="home4.jpg" alt="Education preview">
+                            <span class="card-tag">02</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-pill-label">Academics</span>
+                            <div class="card-title-row">
+                                <h4>Education</h4>
+                                <span class="card-arrow">&rarr;</span>
+                            </div>
+                            <p>My schooling milestones leading up to Information Management at UiTM Segamat.</p>
+                            <span class="card-link">Open Education</span>
+                        </div>
+                    </a>
+
+                    <a href="experience.html" class="preview-card reveal" data-category="journey">
+                        <div class="card-media">
+                            <img src="home5.jpg" alt="Experience preview">
+                            <span class="card-tag">03</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-pill-label">Internship</span>
+                            <div class="card-title-row">
+                                <h4>Experience</h4>
+                                <span class="card-arrow">&rarr;</span>
+                            </div>
+                            <p>Real-world exposure in the Registration Department during my internship at Pejabat Tanah Kluang.</p>
+                            <span class="card-link">Open Experience</span>
+                        </div>
+                    </a>
+
+                    <a href="family.html" class="preview-card reveal" data-category="life">
+                        <div class="card-media">
+                            <img src="home6.jpg" alt="Family preview">
+                            <span class="card-tag">04</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-pill-label">Home &amp; Cats</span>
+                            <div class="card-title-row">
+                                <h4>Family</h4>
+                                <span class="card-arrow">&rarr;</span>
+                            </div>
+                            <p>Warm moments with my family at home and my two playful cats, Micki &amp; Chimi.</p>
+                            <span class="card-link">Open Family</span>
+                        </div>
+                    </a>
+
+                    <a href="gallery.html" class="preview-card reveal" data-category="life">
+                        <div class="card-media">
+                            <img src="home7.jpg" alt="Gallery preview">
+                            <span class="card-tag">05</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-pill-label">Memories</span>
+                            <div class="card-title-row">
+                                <h4>Gallery</h4>
+                                <span class="card-arrow">&rarr;</span>
+                            </div>
+                            <p>Captured snapshots from campus life, internship days, and simple daily joys.</p>
+                            <span class="card-link">Open Gallery</span>
+                        </div>
+                    </a>
+
+                    <a href="contact.html" class="preview-card reveal" data-category="journey">
+                        <div class="card-media">
+                            <img src="home8.jpg" alt="Contact preview">
+                            <span class="card-tag">06</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-pill-label">Connect</span>
+                            <div class="card-title-row">
+                                <h4>Contact</h4>
+                                <span class="card-arrow">&rarr;</span>
+                            </div>
+                            <p>Reach out to say hello, ask questions, or connect for future opportunities.</p>
+                            <span class="card-link">Open Contact</span>
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Back-to-top button above copyright footer -->
+            <div class="top-arrow-wrap">
+                <button type="button" class="top-arrow-btn" onclick="scrollToTop()" title="Back to top" aria-label="Back to top">
+                    &uarr;
+                </button>
+            </div>
+
+            <!-- Page footer -->
+            <footer>
+                <p>
+                    Copyright &copy; 2026 NURUL HUSNA BINTI ABDULLAH ZAWAWI.
+                    All Rights Reserved.
+                </p>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        // Render current date and time inside #live-clock
+        function updateClock() {
+            const now = new Date();
+            const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true };
+            const timeString = now.toLocaleTimeString('en-US', timeOptions);
+            const dateOptions = { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' };
+            const dateString = now.toLocaleDateString('en-US', dateOptions);
+            const clockElement = document.getElementById('live-clock');
+            if (clockElement) {
+                clockElement.innerHTML = `
+                    <div class="clock-top-row">
+                        <span class="clock-pill">LIVE</span>
+                        <span class="clock-date">${dateString}</span>
+                    </div>
+                    <div class="clock-time">${timeString}</div>
+                `;
+            }
+        }
+
+        // Scale root font size within 85% to 130%
+        let currentFontPercent = 100;
+        function changeFontSize(step) {
+            currentFontPercent = Math.min(130, Math.max(85, currentFontPercent + (step * 10)));
+            document.documentElement.style.fontSize = currentFontPercent + '%';
+        }
+
+        // Restore root font size to 100%
+        function resetFontSize() {
+            currentFontPercent = 100;
+            document.documentElement.style.fontSize = '100%';
+        }
+
+        // Scroll smoothly to the top of the window
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            updateClock();
+            setInterval(updateClock, 1000);
+
+            // Toggle .active-reveal when .reveal elements enter view
+            const revealElements = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active-reveal');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            revealElements.forEach(el => observer.observe(el));
+
+            // Filter .preview-card items by data-category
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const previewCards = document.querySelectorAll('.preview-card');
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterButtons.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    const selected = btn.getAttribute('data-filter');
+                    previewCards.forEach(card => {
+                        const category = card.getAttribute('data-category');
+                        if (selected === 'all' || category === selected) {
+                            card.classList.remove('hidden-card');
+                        } else {
+                            card.classList.add('hidden-card');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
